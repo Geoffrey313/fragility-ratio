@@ -1,0 +1,27 @@
+# --- data: proprietary, never committed (keep the README) ---
+data/*
+!data/README.md
+
+# --- regenerated outputs: figures rebuild from code; committed CSVs stay ---
+output/figures/
+code/output/
+code/output_crypto/
+code/__pycache__/
+*.pyc
+
+# --- LaTeX build artifacts ---
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/main.pdf
+
+# --- OS / editor noise ---
+.DS_Store
+*~
+.vscode/
+.idea/
