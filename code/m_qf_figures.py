@@ -21,7 +21,7 @@ import yaml
 
 HERE = Path(__file__).resolve().parent
 TAB = HERE / "output" / "tables"
-OUT = HERE.parents[1] / "paper" / "figures"
+OUT = HERE.parents[1] / "output" / "figures"
 OUT.mkdir(parents=True, exist_ok=True)
 H_FWD = 20
 

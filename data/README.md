@@ -24,8 +24,8 @@ which is the only input the analysis scripts read.
 - **US mega-cap day**: one LOBSTER sample day (https://lobsterdata.com); clean with
   `code/02_clean_lobster.py`.
 
-## No data? You can still verify the paper
+## No data? You can still verify the results
 
-Every aggregate number quoted in the manuscript is committed as CSV under `output/tables/`, and
-all final figures are committed under `paper/figures/`, so `make paper` rebuilds the PDF without
-any data access.
+Every aggregate number is committed as CSV under `output/tables/`, so the results can be inspected
+without any data access. Figures regenerate locally into `output/figures/` via `make figures`
+(not committed).

@@ -233,7 +233,7 @@ def make_fig(curveL, curveV, base_false):
     ax.set_ylabel(r"wrong-direction rate among kept shades (%)")
     ax.legend(loc="lower right"); despine(ax)
 
-    out = HERE.parents[1] / "paper" / "figures" / "qf_quote_filtration.png"
+    out = HERE.parents[1] / "output" / "figures" / "qf_quote_filtration.png"
     out.parent.mkdir(parents=True, exist_ok=True)
     finish(fig, out); print(f"[fig] wrote {out}")
 

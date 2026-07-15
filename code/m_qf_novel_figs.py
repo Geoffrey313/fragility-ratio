@@ -22,7 +22,7 @@ import pandas as pd
 import yaml
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE.parents[1] / "paper" / "figures"
+OUT = HERE.parents[1] / "output" / "figures"
 OUT.mkdir(parents=True, exist_ok=True)
 H = 20
 RNG = np.random.default_rng(0)
